@@ -31,7 +31,7 @@ function Projects() {
       category: "Concept Web App",
       tech: "HTML, CSS, JavaScript",
       desc: "A value-oriented web platform designed for children focusing on structured learning and clean user interface.",
-      liveLink: "https://kivo.netlify.app/",
+      liveLink: "https://kids-guard-tales.lovable.app/?utm_source=lovable-editor",
       githubLink: "https://github.com/Mahi19030319/KIVO"
     },
     {
