@@ -10,6 +10,13 @@ function Projects() {
       desc: "A personal portfolio website built to showcase my skills, projects, and contact information with a fully responsive modern UI."
     },
     {
+      title: "Task-Manager",
+      category: "Website",
+      tech: "React, Tailwind CSS",
+      desc: "A simple task management web application allowing users to create, edit, and delete tasks with a clean and intuitive interface.",
+
+    },
+    {
       title: "Ship Reservation System",
       category: "Frontend Project",
       tech: "HTML, CSS, JavaScript",

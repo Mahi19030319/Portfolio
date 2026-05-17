@@ -35,17 +35,17 @@ function About() {
           <div className="flex gap-10">
 
             <div>
-              <h3 className="text-3xl font-bold text-green-400">5+</h3>
+              <h3 className="text-3xl font-bold text-green-400">6+</h3>
               <p className="text-gray-500">Projects</p>
             </div>
 
             <div>
-              <h3 className="text-3xl font-bold text-green-400">1+</h3>
+              <h3 className="text-3xl font-bold text-green-400">2+</h3>
               <p className="text-gray-500">Years Learning</p>
             </div>
 
             <div>
-              <h3 className="text-3xl font-bold text-green-400">5+</h3>
+              <h3 className="text-3xl font-bold text-green-400">6+</h3>
               <p className="text-gray-500">Technologies</p>
             </div>
 
@@ -78,7 +78,7 @@ function About() {
               { name: "CSS", width: "85%" },
               { name: "JavaScript", width: "80%" },
               { name: "React", width: "65%" },
-              { name: "Tailwind CSS", width: "60%" },
+              { name: "Tailwind CSS", width: "80%" },
             ].map((skill) => (
               <div key={skill.name}>
 
