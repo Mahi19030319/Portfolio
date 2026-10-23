@@ -14,23 +14,15 @@ function Projects() {
       title: "Task-Manager",
       category: "Website",
       tech: "React, Tailwind CSS",
-      desc: "A simple task management web application allowing users to create, edit, and delete tasks with a clean and intuitive interface.",
+      desc: "A task management web application allowing users to create, edit, and delete tasks with a clean and intuitive interface.",
       liveLink: "https://task-managerm.netlify.app/",
       githubLink: "https://github.com/Mahi19030319/Task-Manager"
-    },
-    {
-      title: "Ship Reservation System",
-      category: "Frontend Project",
-      tech: "HTML, CSS, JavaScript",
-      desc: "An interactive ship reservation interface allowing users to explore ships and simulate booking functionality.",
-      liveLink: "https://ship-reservation-system.netlify.app/",
-      githubLink: "https://github.com/Mahi19030319/Ship-Reservation-System"
     },
     {
       title: "KIVO — Kids Integrated Value-Oriented Mobile",
       category: "Concept Web App",
       tech: "HTML, CSS, JavaScript",
-      desc: "A value-oriented web platform designed for children focusing on structured learning and clean user interface.",
+      desc: "A value-oriented web platform designed for children, focusing on structured learning and a clean user interface.",
       liveLink: "https://kids-guard-tales.lovable.app/?utm_source=lovable-editor",
       githubLink: "https://github.com/Mahi19030319/KIVO"
     },
@@ -39,7 +31,7 @@ function Projects() {
       category: "Web Application",
       tech: "React, Tailwind CSS, Node.js",
       desc: "A skill-exchange web application connecting users to share and learn new skills through a modern and responsive interface.",
-      liveLink: "skill-exchange-platfrm.netlify.app",
+      liveLink: "https://skill-ep.netlify.app/",
       githubLink: "https://github.com/Mahi19030319/Skill-Exchange"
     },
     {
@@ -47,6 +39,46 @@ function Projects() {
       category: "IoT Hardware",
       tech: "Arduino, Soil Sensors, Blynk, ThingSpeak",
       desc: "An IoT-based soil testing system measuring soil parameters and sending data to cloud platforms for visualization.",
+      liveLink: "#",
+      githubLink: "#"
+    },
+
+    // AI PROJECT 1: AI Chatbot
+    {
+      title: "Mahesh AI — Intelligent Chatbot",
+      category: "Generative AI",
+      tech: "Python, Streamlit, Groq API, LLMs",
+      desc: "An AI-powered conversational chatbot designed to answer user questions through an interactive interface. The application uses a large language model to generate responses and provides a conversational experience through a Streamlit interface.",
+      liveLink: "https://maheshchatbot-gu2gnmrgegd9agrbuesoap.streamlit.app/",
+      githubLink: "#"
+    },
+
+    // AI PROJECT 2: Text Summarizer
+    {
+      title: "SummarAI — AI Text Summarizer",
+      category: "Natural Language Processing",
+      tech: "Python, Streamlit, Groq API, LLMs",
+      desc: "An AI-powered text summarization application that transforms lengthy text into concise, readable summaries. Designed to make information easier to understand and review.",
+      liveLink: "https://textsummarization-xppnryyfu4yhxtfswdexzg.streamlit.app/",
+      githubLink: "#"
+    },
+
+    // AI PROJECT 3: RAG Application
+    {
+      title: "RAG-Based Document Q&A System",
+      category: "Retrieval-Augmented Generation",
+      tech: "Python, Streamlit, Hugging Face, ChromaDB, Groq",
+      desc: "A document question-answering application that allows users to upload PDF and TXT files and ask questions about their content. It uses embeddings, vector search, and retrieval-augmented generation to produce context-grounded answers from uploaded documents.",
+      liveLink: "https://maheshrag-yakbmsxmi4vvz3t4rplztd.streamlit.app/",
+      githubLink: "#"
+    },
+
+    // AI PROJECT 4: Object Detection
+    {
+      title: "Real-Time Object Detection",
+      category: "Computer Vision",
+      tech: "Python, YOLOv8, OpenCV, Streamlit",
+      desc: "A computer vision application built around YOLOv8 for detecting and identifying objects in visual input. The project explores object localization, bounding boxes, class labels, and confidence scores.",
       liveLink: "#",
       githubLink: "#"
     }
@@ -68,8 +100,9 @@ function Projects() {
           </h2>
 
           <p className="text-gray-400 max-w-2xl mx-auto text-lg">
-            Selected projects demonstrating my frontend development
-            and IoT engineering skills.
+            A collection of projects showcasing my skills in web
+            development, artificial intelligence, generative AI,
+            computer vision, and IoT engineering.
           </p>
         </div>
 
@@ -79,16 +112,16 @@ function Projects() {
             <div
               key={index}
               className="
-              group
-              bg-white/5
-              backdrop-blur-lg
-              border border-green-500/20
-              rounded-3xl
-              p-10
-              hover:border-green-400
-              hover:-translate-y-3
-              hover:shadow-green-500/10
-              transition duration-500
+                group
+                bg-white/5
+                backdrop-blur-lg
+                border border-green-500/20
+                rounded-3xl
+                p-10
+                hover:border-green-400
+                hover:-translate-y-3
+                hover:shadow-green-500/10
+                transition duration-500
               "
             >
               {/* Category */}
@@ -115,25 +148,38 @@ function Projects() {
               </div>
 
               {/* Buttons */}
-              <div className="flex gap-4">
+              <div className="flex flex-wrap gap-4">
                 {/* Live Demo Button */}
                 <a
                   href={project.liveLink}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={(e) => {
+                    if (project.liveLink === "#") {
+                      e.preventDefault();
+                    }
+                  }}
+                  aria-disabled={project.liveLink === "#"}
+                  className={
+                    project.liveLink === "#"
+                      ? "pointer-events-none opacity-40"
+                      : ""
+                  }
                 >
                   <button
+                    disabled={project.liveLink === "#"}
                     className="
-                    px-6 py-3
-                    border border-green-400
-                    rounded-xl
-                    text-green-400
-                    hover:bg-green-400
-                    hover:text-black
-                    hover:scale-105
-                    hover:shadow-lg
-                    hover:shadow-green-400/30
-                    transition duration-300
+                      px-6 py-3
+                      border border-green-400
+                      rounded-xl
+                      text-green-400
+                      hover:bg-green-400
+                      hover:text-black
+                      hover:scale-105
+                      hover:shadow-lg
+                      hover:shadow-green-400/30
+                      transition duration-300
+                      disabled:cursor-not-allowed
                     "
                   >
                     Live Demo
@@ -145,18 +191,31 @@ function Projects() {
                   href={project.githubLink}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={(e) => {
+                    if (project.githubLink === "#") {
+                      e.preventDefault();
+                    }
+                  }}
+                  aria-disabled={project.githubLink === "#"}
+                  className={
+                    project.githubLink === "#"
+                      ? "pointer-events-none opacity-40"
+                      : ""
+                  }
                 >
                   <button
+                    disabled={project.githubLink === "#"}
                     className="
-                    px-6 py-3
-                    bg-green-400
-                    text-black
-                    rounded-xl
-                    font-semibold
-                    hover:scale-105
-                    hover:shadow-lg
-                    hover:shadow-green-400/30
-                    transition duration-300
+                      px-6 py-3
+                      bg-green-400
+                      text-black
+                      rounded-xl
+                      font-semibold
+                      hover:scale-105
+                      hover:shadow-lg
+                      hover:shadow-green-400/30
+                      transition duration-300
+                      disabled:cursor-not-allowed
                     "
                   >
                     Source Code
